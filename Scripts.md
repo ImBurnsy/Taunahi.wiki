@@ -1,4 +1,4 @@
-# This page outlines how to use the different scripts that are part of Taunahi.
+This page outlines how to use the different scripts that are part of Taunahi.
 
 * [Farming 🌾](#Farming)
 * [Combat ⚔️](#Combat)
